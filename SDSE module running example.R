@@ -1,7 +1,8 @@
 
 #----- The running example to demonstrate the SDSE module functionality---
 # Author: Dr. Sina NAMAKI-ARAGHI ----
-
+# This file just contain a simple system dynamics model to illustrate the funcitonality 
+# of a larger module to be shared in another format
 #---> Step 1: Please do install the required libraries:
 
 library(dplyr)
@@ -129,3 +130,5 @@ ggplot(result_long, aes(x = time, y = Value, color = Variable)) +
        color = "State Variable") +
   theme(legend.position = "bottom",
         plot.title = element_text(face = "bold", hjust = 0.5))
+
+
